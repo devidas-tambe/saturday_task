@@ -1,0 +1,10 @@
+from turtle import *
+color("red")
+begin_fill()
+pensize(10)
+left(50)
+forward(133)
+circle(50, 200)
+right(14)
+forward(13)
+end_fill()
